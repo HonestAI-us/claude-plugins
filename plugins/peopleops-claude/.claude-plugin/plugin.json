@@ -5,7 +5,7 @@
   "author": {
     "name": "HonestAI"
   },
-  "icon": "icon.png",
+  "icon": "./icon.png",
   "homepage": "https://honestai.us/",
   "termsOfServiceUrl": "https://honestai.us/plugins/terms",
   "supportUrl": "https://honestai.us/plugins/support",
