@@ -1,0 +1,14 @@
+{
+  "name": "peopleops",
+  "version": "0.1.1",
+  "description": "Use authorized PeopleOps workflows through the HonestAI MCP gateway.",
+  "author": {
+    "name": "HonestAI"
+  },
+  "icon": "./assets/plugin-icon.png",
+  "homepage": "https://honestai.us/",
+  "termsOfServiceUrl": "https://honestai.us/plugins/terms",
+  "supportUrl": "https://honestai.us/plugins/support",
+  "documentationUrl": "https://honestai.us/business-ai-kits",
+  "privacyPolicyUrl": "https://honestai.us/plugins/privacy"
+}
