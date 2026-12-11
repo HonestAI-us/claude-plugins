@@ -1,0 +1,15 @@
+{
+  "name": "salesops",
+  "displayName": "HonestAI SalesOps",
+  "version": "0.1.14",
+  "description": "Prepare private SDR drafts and reports through the authorized SalesOps gateway.",
+  "author": {
+    "name": "HonestAI"
+  },
+  "icon": "icon.png",
+  "homepage": "https://honestai.us/business-ai-kits",
+  "documentationUrl": "https://honestai.us/business-ai-kits",
+  "supportUrl": "https://honestai.us/plugins/support",
+  "privacyPolicyUrl": "https://honestai.us/plugins/privacy",
+  "termsOfServiceUrl": "https://honestai.us/plugins/terms"
+}

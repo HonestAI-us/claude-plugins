@@ -1,0 +1,15 @@
+{
+  "name": "marketingops",
+  "displayName": "HonestAI MarketingOps",
+  "version": "0.1.15",
+  "description": "Plan campaigns, draft content, and review marketing performance through the authorized MarketingOps gateway.",
+  "author": {
+    "name": "HonestAI"
+  },
+  "icon": "icon.png",
+  "homepage": "https://honestai.us/business-ai-kits",
+  "documentationUrl": "https://honestai.us/business-ai-kits",
+  "supportUrl": "https://honestai.us/plugins/support",
+  "privacyPolicyUrl": "https://honestai.us/plugins/privacy",
+  "termsOfServiceUrl": "https://honestai.us/plugins/terms"
+}

@@ -1,0 +1,44 @@
+HonestAI SalesOps for Claude
+Limited-Use License
+
+Copyright (c) 2026 SA Technologies Inc. All rights reserved.
+
+1. Scope
+This license applies to the HonestAI SalesOps for Claude package,
+including its skill instructions and documentation, to the extent owned by
+SA Technologies Inc. ("HonestAI"). Third-party materials, if any, remain
+subject to their own terms and notices.
+
+2. Permission to use
+SA Technologies Inc. grants each recipient of an authorized release
+a non-exclusive, non-transferable, non-sublicensable license to download,
+install, and use the package for personal or internal business purposes
+in supported Claude products, and to make copies reasonably necessary
+for installation and use.
+
+3. Redistribution and branding
+Except where applicable law permits or HonestAI separately authorizes it
+in writing, recipients may not redistribute, repackage, sell, sublicense,
+or publicly distribute the package or modified copies of it. Retain all
+copyright and license notices in permitted copies. This license grants no
+right to use the trademarks or logos of HonestAI, SA Technologies Inc.,
+Anthropic or any other party. Compatibility with Claude does not imply
+Anthropic endorsement.
+
+4. Platform and directory terms
+This license does not restrict any rights separately granted to Anthropic
+by HonestAI under applicable directory terms, or rights independently
+granted by the repository hosting service under its terms. Use of Claude
+is subject to Anthropic's applicable terms. This license governs the
+package, not ownership or permissible use of generated output.
+
+5. Review and liability
+This beta is provided as is and as available. Verify drafts, figures and
+recommendations before relying on or sharing them. To the extent permitted
+by applicable law, HonestAI disclaims implied warranties and liability for
+indirect or consequential loss arising from use of the package. Nothing in
+this license excludes or limits rights or liability that cannot lawfully
+be excluded or limited.
+
+6. Questions
+For license, permission, or security questions: info@honestai.us.

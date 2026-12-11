@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "SA_Enterprise_MCP_Gateway": {
+      "type": "http",
+      "url": "https://claude-peopleops-plugin-jviz.vercel.app/mcp",
+      "oauth": {
+        "scopes": "mcp.read"
+      }
+    }
+  }
+}
